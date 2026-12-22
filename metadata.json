@@ -1,0 +1,6 @@
+{
+  "name": "Ibrahim — Tablets: Models & Prices",
+  "description": "Interactive 3D showcase of tablets, specifications, and approximate market prices from Ibrahim (+92 337 3966780).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
